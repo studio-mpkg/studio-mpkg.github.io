@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>studio.mpkg</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 10%;
+    border-bottom:1px solid #222;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    color:#d60000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:30px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#d60000;
+}
+
+.hero{
+    min-height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:64px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    color:#bdbdbd;
+    font-size:20px;
+    margin-bottom:35px;
+}
+
+.button{
+    text-decoration:none;
+    color:white;
+    background:#d60000;
+    padding:15px 40px;
+    border-radius:8px;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.button:hover{
+    background:#ff1a1a;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:60px 10%;
+}
+
+.card{
+    background:#151515;
+    border:1px solid #222;
+    padding:30px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.card:hover{
+    border-color:#d60000;
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#d60000;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#bdbdbd;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#777;
+    border-top:1px solid #222;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">studio.mpkg</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="https://studio-mpkg.github.io/games">Games</a>
+        <a href="#">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Creating and Publishing Games</h1>
+
+    <p>
+        studio.mpkg is an independent game studio focused on
+        developing and publishing unique gaming experiences
+        for players around the world.
+    </p>
+
+    <a href="https://studio-mpkg.github.io/games" class="button">Our Games</a>
+</section>
+
+<section class="features">
+
+    <div class="card">
+        <h3>Game Development</h3>
+        <p>Building original games with modern technology and creative ideas.</p>
+    </div>
+
+    <div class="card">
+        <h3>Game Publishing</h3>
+        <p>Helping projects reach players through professional publishing.</p>
+    </div>
+
+    <div class="card">
+        <h3>Community</h3>
+        <p>Creating games together with feedback and support from players.</p>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 studio.mpkg. All rights reserved.
+</footer>
+
+</body>
+</html>
